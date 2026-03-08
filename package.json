@@ -1,0 +1,23 @@
+{
+  "name": "clawstack-sentinel",
+  "version": "0.1.0",
+  "description": "One-command security scanner for OpenClaw deployments",
+  "main": "dist/src/cli.js",
+  "bin": {
+    "clawstack-sentinel": "./dist/src/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "audit": "node dist/src/cli.js audit",
+    "test": "node --test dist/test/**/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["security", "scanner", "openclaw", "clawstack"],
+  "author": "ClawStack",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  },
+  "dependencies": {}
+}
