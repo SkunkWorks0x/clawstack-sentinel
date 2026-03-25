@@ -18,6 +18,7 @@ const SKIP_DIRS = new Set([
   "build",
   ".next",
   "__pycache__",
+  "test",
 ]);
 
 const MAX_FILE_SIZE = 1_000_000; // 1MB
