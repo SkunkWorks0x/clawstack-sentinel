@@ -46,7 +46,7 @@ clawstack-sentinel audit [options]
 
 --path <dir>      Directory to scan (default: current directory)
 --output <file>   Report output path (default: ./sentinel-report.md)
---json            Output JSON instead of terminal formatting
+--json            Write JSON to stdout only. This mode ignores --output.
 ```
 
 ## Part of ClawStack
